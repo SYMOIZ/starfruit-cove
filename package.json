@@ -1,0 +1,26 @@
+{
+  "name": "starfruit-cove",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 60-second island arcade game: help Pip the otter gather starfruit while dodging crabs and coconuts.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/lilita-one": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
