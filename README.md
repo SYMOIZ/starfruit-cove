@@ -2,6 +2,8 @@
 
 A 60-second island arcade game. Help **Pip the otter** gather stars while dodging crabs and rolling coconuts.
 
+**Play it: https://starfruit-cove.vercel.app**
+
 ## Play
 
 | Action | Keyboard | Touch |
